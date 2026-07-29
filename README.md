@@ -30,7 +30,7 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 
 ### Web-apps
 <ul>
-<li><a href="https://github.com/darthvader58/whatrobe">Whatrobe</a> : A web app that gives outfit recommendations and try-ons for your entire wardrobe, supported with fashion tagging as well as user personalization. Available at <a href="https://whatrobe.vercel.app"><i>whatrobe.vercel.app</i></a><br></li>
+<li><a href="https://github.com/darthvader58/whatrobe">Whatrobe</a> : A web app that gives outfit recommendations and try-ons for your entire wardrobe, supported with fashion tagging as well as user personalization. Available at <a href="https://mywhatrobe.vercel.app"><i>whatrobe.vercel.app</i></a><br></li>
 <li><a href="https://github.com/arpan404/metal_lab">Metal Lab</a> : Metal Lab is a GPU-accelerated virtual physics lab that uses AI-guided experiments, interactive simulations, and games to deliver experiential learning. <br></li>
 <li><a href="https://github.com/darthvader58/biryani">Formath</a> : A web app that analyzes step-by-step math solutions from uploaded images, identifies errors, and provides feedback. Available at <a href="https://formath.vercel.app"><i>formath.vercel.app</i></a><br></li>
 </ul>
