@@ -127,6 +127,8 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 <img alt="Java" src="https://img.shields.io/badge/Java-%232D2B55.svg?&style=for-the-badge&logo=Java&color=2D2B55">
 <img alt="Js" src="https://img.shields.io/badge/Javascript-%232D2B55.svg?&style=for-the-badge&logo=javascript&color=2D2B55">
 <img alt="Rust" src="https://img.shields.io/badge/Rust-%232D2B55.svg?&style=for-the-badge&logo=rust&color=2D2B55">
+<img alt="Swift" src="https://img.shields.io/badge/Swift-%232D2B55.svg?&style=for-the-badge&logo=swift&color=2D2B55">
+<img alt="Triton" src="https://img.shields.io/badge/Triton-%232D2B55.svg?&style=for-the-badge&logo=openai&color=2D2B55">
 <img alt="Go" src="https://img.shields.io/badge/Go Language-%232D2B55.svg?&style=for-the-badge&logo=go&color=2D2B55">
 <img alt="Ruby" src="https://img.shields.io/badge/Ruby-%232D2B55.svg?&style=for-the-badge&logo=Ruby&color=2D2B55&logoColor=CC342D">
 <img alt="Astro" src="https://img.shields.io/badge/Astro-%232D2B55.svg?&style=for-the-badge&logo=astro&color=2D2B55">
@@ -150,6 +152,7 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 <img alt="Node" src="https://img.shields.io/badge/Node-%232D2B55.svg?&style=for-the-badge&logo=nodedotjs&color=2D2B55">
 <img alt="Next" src="https://img.shields.io/badge/Next-%232D2B55.svg?&style=for-the-badge&logo=nextdotjs&color=2D2B55">
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-%232D2B55.svg?&style=for-the-badge&logo=flutter&color=2D2B55">
+<img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-%232D2B55.svg?&style=for-the-badge&logo=swift&color=2D2B55">
 <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%232D2B55.svg?&style=for-the-badge&logo=mongodb&color=2D2B55">
 <img alt="Django" src="https://img.shields.io/badge/Django-%232D2B55.svg?&style=for-the-badge&logo=django&color=2D2B55">
 <img alt="Flask" src="https://img.shields.io/badge/Flask-%232D2B55.svg?&style=for-the-badge&logo=flask&color=2D2B55">
