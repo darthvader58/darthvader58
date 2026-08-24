@@ -21,6 +21,7 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 ## Projects Highlights
 ### Games
 <ul>
+<li><a href="https://github.com/darthvader58/langtour">Langtour</a> : A language learning story mode game that teaches you how to tackle daily life scenarios. Available at <a href="https://lang.tours">lang.tours</a><br></li>
 <li><a href="https://github.com/darthvader58/numericle">Numericle</a> : Daily Math Sequence Finding Puzzle : Wordle but for mathematicians! Available at <a href="numericle.space"><i>numericle.space</i></a><br></li>
 <li><a href="https://github.com/darthvader58/braindevils">BrainDevils</a> : Fun collection of 3 simple games that improve fine motor skills. Available at <a href="braindevils.vercel.app"><i>braindevils.vercel.app</i></a><br></li>
 <li><a href="https://github.com/darthvader58/terrader">Terrader</a> : A crypto-trading game that spreads awareness about crypto mining-caused carbon emissions. Available at <a href="terrader.vercel.app"><i>terrader.vercel.app</i></a><br></li>
@@ -28,8 +29,16 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 <li><a href="https://github.com/darthvader58/linkedin_queens_solution">Linkedin Queens Game Solution</a> : Solves any N*N board. Supports multiple solutions too.<br></li>
 </ul>
 
+### Physics and Simulations
+<ul>
+<li><a href="https://github.com/darthvader58/phi1">Pit Wall</a> : Write strategy bots that compete in physics-accurate F1 simulations.<br></li>
+<li><a href="https://github.com/darthvader58/GameOfLife">GameOfLife</a> : Conway's Game of Life implementation on a toroidal plane with an iOS native interface.<br></li>
+</ul>
+
 ### Web-apps
 <ul>
+<li><a href="https://github.com/Woofcare/WoofCare">WoofCare</a> : A social network connecting dog owners, shelters, and veterinarians across India, with real-time chat and location-based services. Check out <a href="https://woofcare-solutions.org">woofcare-solutions.org</a><br></li>
+<li><a href="https://github.com/darthvader58/Tansen">Tansen</a> : An AI music transcription system that converts audio into readable instrument-based musical notation using deep learning models.<br></li>
 <li><a href="https://github.com/darthvader58/whatrobe">Whatrobe</a> : A web app that gives outfit recommendations and try-ons for your entire wardrobe, supported with fashion tagging as well as user personalization. Available at <a href="https://mywhatrobe.vercel.app"><i>whatrobe.vercel.app</i></a><br></li>
 <li><a href="https://github.com/arpan404/metal_lab">Metal Lab</a> : Metal Lab is a GPU-accelerated virtual physics lab that uses AI-guided experiments, interactive simulations, and games to deliver experiential learning. <br></li>
 <li><a href="https://github.com/darthvader58/biryani">Formath</a> : A web app that analyzes step-by-step math solutions from uploaded images, identifies errors, and provides feedback. Available at <a href="https://formath.vercel.app"><i>formath.vercel.app</i></a><br></li>
@@ -39,6 +48,7 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 <ul>
 <li><a href="https://github.com/darthvader58/knockscript">Knockscript</a> : A toy Programming Language based on Knock Knock Jokes. Available at <a href="knockscript.up.railway.app"><i>knockscript.up.railway.app</i></a><br></li>
 <li><a href="https://github.com/darthvader58/kaleshscript">Kaleshscript</a> : A toy Programming Language based on Delhi's street language, memes and cusses. Available at <a href="kaleshscript.vercel.app"><i>kaleshscript.vercel.app</i></a><br></li>  
+<li><a href="https://github.com/darthvader58/lua-interpreter">Lua Interpreter</a> : A Lua programming language interpreter written in Go.<br></li>
 </ul>
 
 ### Libraries and Tools
@@ -51,6 +61,7 @@ I am a passionate tech enthusiast who loves to innovate and build variety of pro
 ### ML
 <ul>
   <li><a href="https://github.com/darthvader58/Machine_Learning_From_Scratch">ML Algorithms</a> made from scratch without libraries like tensorflow, pytorch or scikit-learn.</li>
+  <li><a href="https://github.com/darthvader58/Anagnor">Anagnor</a> : A landslide detection system using computer vision and satellite imagery analysis.</li>
 </ul>
 
 ### Open-Source Contributions (Approved)
