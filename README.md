@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-# Shashwat Raj 
-
 
 <a href="https://www.linkedin.com/in/raj-shashwat"><img alt="Linkedin" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=Linkedin&logoColor=white&color=0077B5"></a>
 <a href="https://www.github.com/darthvader58"><img alt="GitHub followers" src="https://img.shields.io/github/followers/darthvader58?&style=for-the-badge&color=419478&logo=github"></a>
