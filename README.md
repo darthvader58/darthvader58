@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(max-width: 500px)" srcset="mochi-dark-phone.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-dark.svg" width="830">
+  </picture>
+</p>
+
 # Shashwat Raj 
 
 
